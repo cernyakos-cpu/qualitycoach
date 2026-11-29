@@ -69,7 +69,7 @@ nav a:hover,nav a.active{background:var(--accent-soft);color:var(--accent-dark);
 .beta-head{position:relative;z-index:1;max-width:760px;}
 .beta-pill{display:inline-block;background:#111;color:#ffd94a;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:14px;}
 .beta-card h2{font-size:clamp(1.7rem,4.2vw,2.6rem);text-transform:uppercase;letter-spacing:.02em;color:#111;margin-bottom:12px;}
-.beta-card h2 em{font-style:normal;background:#111;color:#ffd94a;padding:0 10px;border-radius:8px;}
+.beta-card h2 em{font-style:normal;background:#111;color:#ffd94a;padding:0 10px;border-radius:8px;white-space:nowrap;}
 .beta-card p{color:#1d1a12;font-size:1.05rem;margin:0;}
 .beta-now{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 22px;}
 .beta-now span{font-weight:800;color:#111;font-size:.9rem;}
