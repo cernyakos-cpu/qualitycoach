@@ -144,6 +144,7 @@ nav a.nav-beta{color:#b7790a;}
 .tile:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(10,30,40,.10);}
 .tile .pic{aspect-ratio:4/5;background:var(--bg-dark);overflow:hidden;position:relative;}
 .tile .pic img{width:100%;height:100%;object-fit:cover;object-position:center top;}
+.tile .pic.phone{aspect-ratio:9/16;}  /* phone-size images: the whole screen is visible */
 .badge-over,.timer-over,.chal-over{position:absolute;left:14px;bottom:14px;border-radius:12px;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.35);}
 .badge-over{background:rgba(10,15,18,.85);color:#7cf2b7;padding:8px 12px;font-size:.85rem;}
 .timer-over{background:rgba(10,15,18,.85);color:#fff;padding:8px 14px;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums;}
