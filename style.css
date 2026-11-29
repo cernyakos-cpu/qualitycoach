@@ -83,6 +83,8 @@ nav a:hover,nav a.active{background:var(--accent-soft);color:var(--accent-dark);
 .beta-cta .btn{background:#111;color:#ffd94a;}
 .beta-cta .btn:hover{background:#000;}
 .beta-note{font-size:.85rem;font-weight:700;color:#1d1a12;}
+.beta-privacy{position:relative;z-index:1;margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(0,0,0,.15);font-size:.82rem;line-height:1.5;color:#1d1a12;}
+.beta-privacy a{color:#1d1a12;font-weight:700;text-decoration:underline;}
 nav a.nav-beta{color:#b7790a;}
 
 /* Hero */
