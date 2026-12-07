@@ -433,3 +433,8 @@ footer a:hover{color:var(--accent-dark);}
   .beta-card{padding:26px 20px 24px;}
   .beta-card::after{font-size:6rem;top:-14px;}
 }
+
+.xp-head .xp-by{display:flex;align-items:center;gap:9px;margin:0 0 12px;font-size:.82rem;color:#5d646b;}
+.xp-head .xp-by img{width:34px;height:34px;flex:0 0 34px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--xp-accent,#ff5a1f);object-fit:cover;}
+.xp-head .xp-by b{color:#1d2027;font-weight:700;}
+.xp-mini-grid .xp-av{display:inline-block;width:26px;height:26px;border-radius:50%;border:2px solid #fff;object-fit:cover;vertical-align:middle;margin:0 6px 3px 0;position:static;}
