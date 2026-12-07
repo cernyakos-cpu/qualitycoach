@@ -25,9 +25,9 @@
   <div class="container">
     <span class="eyebrow">Legal</span>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 29 November 2026</p>
+    <p class="updated">Last updated: 7 December 2026</p>
 
-    <div class="box"><strong>In short:</strong> your training videos are analysed on your iPhone and are not uploaded – unless you report a video or open a ticket about it. Such a video is stored only until the ticket is closed, then it is deleted. We collect only what is needed to run your account and your training plan, we never sell your data and we show no ads.</div>
+    <div class="box"><strong>In short:</strong> your training videos are analysed on your iPhone and are not uploaded – unless you report a video or open a ticket about it. Such a video is stored only until the ticket is closed, then it is deleted. We collect only what is needed to run your account, your training plan and your meal plan, we never sell your data and we show no ads.</div>
 
     <h2>1. Who we are</h2>
     <p>Quality Coach ("the app", "we", "us") is developed and operated by Akos Cerny, Madrid, Spain. For any privacy question or request, write to <a href="mailto:cerny.akos@gmail.com">cerny.akos@gmail.com</a>.</p>
@@ -36,14 +36,16 @@
     <table>
       <tr><th>Data</th><th>Where it is kept</th><th>Why</th></tr>
       <tr><td>Training videos you record or upload</td><td>Only on your device</td><td>Form analysis, scoring, albums and progress charts. The analysis runs on the device.</td></tr>
-      <tr><td>Analysis results, scores, workout logs, training plan, challenge results, statistics</td><td>On your device</td><td>To show your plan, history and progress.</td></tr>
-      <tr><td>Profile picture</td><td>On your device</td><td>Shown in the app menu.</td></tr>
+      <tr><td>Analysis results, scores and a small preview image (one frame) of each analysed video; workout logs, training plan, calendar, challenge results, statistics, your own exercises</td><td>On your device and in your account in our cloud database (Supabase)</td><td>To show your plan, history and progress – and to restore them when you log in on a new phone. The video itself is not uploaded.</td></tr>
+      <tr><td>Profile picture</td><td>On your device and in your account (Supabase, private storage)</td><td>Shown in the app menu; restored on a new phone.</td></tr>
+      <tr><td>Nutrition answers (e.g. meals per day, how you eat, diet, intolerances and allergies, foods you dislike, budget, weight goal), your meal plans and the food you log in the macro tracker</td><td>On your device and in your account (Supabase); sent to our server function when a meal plan or a macro estimate is made</td><td>To build a meal plan that fits you, count your macros and restore your data on a new phone.</td></tr>
+      <tr><td>Food photos you take or choose for a macro estimate</td><td>Sent once to our server function and the AI provider (Anthropic) for the estimate; not stored by us</td><td>To estimate the calories and macros of the food in the photo.</td></tr>
       <tr><td>Account data: email address, name, password (stored only as a secure hash)</td><td>Our cloud database provider (Supabase)</td><td>To create and protect your account, log you in and let you reset your password. An account is needed to use the app.</td></tr>
       <tr><td>Questionnaire answers (e.g. age, height, weight, training experience, goals, skills, pain areas, place, equipment, schedule)</td><td>On your device; sent to our server function when a plan is generated</td><td>To build a training plan that fits you.</td></tr>
       <tr><td>Tickets: your reports, questions, observations and feedback (category, text, star rating, date, your name and email)</td><td>Our cloud database provider (Supabase)</td><td>To answer you, fix bugs and improve the app.</td></tr>
 <tr><td>A video you report or open a ticket about: a smaller (720p) copy of the analysed video, its pose data (body keypoints) and its evaluation</td><td>Our cloud database provider (Supabase), in private storage only the developer can open</td><td>So that the developer – and the AI tool he uses for fixing the analysis – can reproduce and fix the problem. <strong>Stored only until the ticket is closed, then deleted.</strong></td></tr>
     </table>
-    <p>Health-related answers (such as pain or injuries) are used only to keep your plan safe – for example to leave out exercises that load a painful area. They are processed on the basis of your explicit consent, which you give by entering them; you can leave these fields empty or delete them at any time.</p>
+    <p>Health-related answers (such as pain or injuries, or food intolerances and allergies) are used only to keep your plan safe – for example to leave out exercises that load a painful area or foods you can't eat. They are processed on the basis of your explicit consent, which you give by entering them; you can leave these fields empty or delete them at any time.</p>
 
     <h2 id="tickets">3. Tickets and reported videos</h2>
 <p>You can report a problem with a video evaluation, ask for help, share an observation or give feedback from the app (under a video or in Help). A ticket is sent only when you send it yourself.</p>
@@ -71,11 +73,11 @@
     <ul>
       <li>We do not sell or rent your data.</li>
       <li>We do not show ads and do not use advertising or tracking SDKs.</li>
-      <li>We do not upload your videos unless you report one or open a ticket about it – and then only until the ticket is closed.</li>
+      <li>We do not upload your videos unless you report one or open a ticket about it – and then only until the ticket is closed. Only a small preview image and the results of each analysis are kept in your account.</li>
     </ul>
 
     <h2>6. Service providers</h2>
-    <p>We use a small number of providers who process data on our behalf and only for the purposes above: Supabase (account login, database and the storage of ticket videos), Anthropic (AI plan generation and the AI tool used for fixing reported analyses) and Apple (app distribution and, if enabled on your device, iCloud backups of the app's data). Some of these providers may process data outside the European Economic Area; in that case the transfer is protected by the safeguards required by the GDPR, such as the European Commission's standard contractual clauses.</p>
+    <p>We use a small number of providers who process data on our behalf and only for the purposes above: Supabase (account login, database and the storage of ticket videos), Anthropic (AI training and meal plan generation, macro estimates from text or food photos, and the AI tool used for fixing reported analyses) and Apple (app distribution and, if enabled on your device, iCloud backups of the app's data). Some of these providers may process data outside the European Economic Area; in that case the transfer is protected by the safeguards required by the GDPR, such as the European Commission's standard contractual clauses.</p>
 
     <h2>7. How long we keep data</h2>
     <p>Data on your device stays until you delete it or remove the app. Account data stays until you delete your account. Videos (and their pose data and evaluation) you reported or opened a ticket about are deleted when the ticket is closed, or at the latest when you delete your account. Ticket texts and replies are deleted when you delete your account.</p>
