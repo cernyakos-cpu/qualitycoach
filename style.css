@@ -295,6 +295,19 @@ nav a.nav-beta{color:#b7790a;}
 .coach-notes .score b{font-size:1.1rem;color:var(--accent-dark);}
 @media (max-width:720px){.coach-notes{position:static;width:auto;transform:none;margin:0;border-radius:0;}}
 
+/* More from Akos */
+#more{background:var(--bg-alt);}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px;}
+.more-card{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-decoration:none;color:var(--text);transition:transform .18s ease, box-shadow .18s ease, border-color .18s;}
+.more-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(10,30,40,.10);border-color:var(--accent);}
+.more-card img,.more-card .mark{width:64px;height:64px;flex:0 0 64px;border-radius:15px;box-shadow:0 6px 14px rgba(0,0,0,.15);}
+.more-card .mark.af{display:flex;align-items:center;justify-content:center;background:#201d1a;color:#ff5a1f;font-weight:900;font-size:1.4rem;letter-spacing:.02em;}
+.more-card h3{margin:4px 0 6px;font-size:1.2rem;text-transform:uppercase;letter-spacing:.02em;}
+.more-card p{margin:0 0 8px;font-size:.93rem;}
+.more-card .tag{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);}
+.more-card .go{font-weight:700;color:var(--accent-dark);}
+@media (max-width:720px){.more-grid{grid-template-columns:1fr;}}
+
 /* FAQ */
 #faq{background:var(--bg);}
 .faq{margin-top:28px;display:flex;flex-direction:column;gap:12px;max-width:820px;}
