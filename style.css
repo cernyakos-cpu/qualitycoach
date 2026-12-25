@@ -438,3 +438,14 @@ footer a:hover{color:var(--accent-dark);}
 .xp-head .xp-by img{width:34px;height:34px;flex:0 0 34px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--xp-accent,#ff5a1f);object-fit:cover;}
 .xp-head .xp-by b{color:#1d2027;font-weight:700;}
 .xp-mini-grid .xp-av{display:inline-block;width:26px;height:26px;border-radius:50%;border:2px solid #fff;object-fit:cover;vertical-align:middle;margin:0 6px 3px 0;position:static;}
+
+.hero-inner h1 .h1-kw{display:block;font-size:clamp(.95rem,1.6vw,1.15rem);letter-spacing:.08em;color:#cdd7db;margin-bottom:14px;line-height:1.35;}
+.more-link{margin:-6px 0 22px;font-weight:600;}
+.more-link a{color:var(--accent);}
+.coach-band{padding:22px 0;background:#fff4ee;border-bottom:1px solid #ffd9c7}
+.coach-band-in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.coach-band img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #ff5a1f}
+.coach-band b{display:block;font-size:1.05rem}
+.coach-band span{color:#5d6b72;font-size:.95rem}
+.coach-band div{flex:1;min-width:220px}
+.coach-band .btn{background:#ff5a1f;border-color:#ff5a1f;color:#fff}
