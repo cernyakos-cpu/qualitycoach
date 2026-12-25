@@ -33,3 +33,8 @@ footer a{color:inherit}
 .hero{background:#13232b;color:#f3f6f7}.hero .lead{color:#cdd7db}.hero .crumbs,.hero .crumbs a{color:#9fb0b6}.hero .eyebrow{color:#22c47e}.hero .btn.ghost{color:#f3f6f7!important;border-color:rgba(243,246,247,.4)}
 .logo img{width:30px;height:30px;border-radius:8px;display:inline-block;vertical-align:middle;margin-right:8px}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.shots img{border-radius:18px;border:1px solid var(--line)}
+
+.langs{display:flex;gap:4px;align-items:center;margin-left:auto;margin-right:10px}.langs a{font-size:1.3rem;line-height:1;text-decoration:none;opacity:.45;padding:4px;border-radius:6px}.langs a:hover,.langs a.on{opacity:1}
+
+.logo,.btn{white-space:nowrap}/*m*/
+@media(max-width:480px){.logo{font-size:.85rem;letter-spacing:.04em}.logo img{width:24px;height:24px;margin-right:5px}.top nav{gap:8px}.langs{margin-right:2px}.langs a{font-size:1.1rem;padding:2px}.btn.small{padding:8px 12px;font-size:.8rem}}
