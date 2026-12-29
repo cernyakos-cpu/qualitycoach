@@ -553,3 +553,6 @@ footer a:hover{color:var(--accent-dark);}
 @media (prefers-reduced-motion:reduce){.ana-screen{overflow-y:auto}.ana-scroll{transition:none}}
 .ana-grid{grid-template-columns:minmax(0,270px) minmax(0,300px) minmax(0,1fr);align-items:center}.ana-video{margin-top:0}@media (max-width:1000px){.ana-grid{grid-template-columns:minmax(0,260px) minmax(0,300px)}}@media (max-width:640px){.ana-grid{grid-template-columns:minmax(0,300px)}}
 .pillar .phone img{aspect-ratio:1206/2622;object-fit:cover;object-position:top center}
+/* shorter phones (Dec 29): pillars use the 9:16 screen, the live card a little shorter than a full iPhone */
+.pillar .phone img{aspect-ratio:540/960;object-fit:cover;object-position:top center}
+.ana-phone{aspect-ratio:300/590}
