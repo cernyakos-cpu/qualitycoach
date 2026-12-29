@@ -118,7 +118,7 @@
       <figure class="phone ana-video"><img src="img/appstore/QC13_01.jpg?v=13" alt="Quality Coach squat analysis: skeleton, knee and hip angles, bar depth −62 cm from standing and a live depth graph" loading="lazy"></figure>
 
       <div class="ana-phone" id="ana-live" aria-label="Animated form score: squat 80 %, 6 reps, 60 cm range">
-        <div class="ana-screen">
+        <div class="ana-screen"><div class="ana-scroll">
           <div class="ana-top">
             <svg class="ana-ring" viewBox="0 0 120 120" aria-hidden="true">
               <circle cx="60" cy="60" r="50" class="trk"/>
@@ -152,7 +152,7 @@
             <h4 class="fix">Where you can improve</h4>
             <p><i class="dot fix"></i><span><b>Depth</b> – about parallel, go a little deeper</span></p>
             <p><i class="dot fix"></i><span><b>Lowering</b> – 0.2 s per rep is fast, control it (about 2 s)</span></p>
-          </div>
+          </div></div>
         </div>
       </div>
 
@@ -200,33 +200,21 @@
         <span class="num">01 · CORRECT</span>
         <h3>Fix your form</h3>
         <p>Upload a set from your phone or use the live voice coach. The app finds your joints, measures the angles, scores the set from 0 to 100 % and tells you the one thing to improve.</p>
+        <div class="phone"><img src="img/appstore/QC13_05.jpg?v=13" alt="Your coach noticed: repeated mistakes across five handstand videos with the measured angles" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">02 · PLAN</span>
         <h3>Train the right way</h3>
         <p>Answer a short questionnaire and get an 8-week plan for your level, time, place and equipment: skills first, then strength, accessories, stamina and a challenge.</p>
+        <div class="phone"><img src="img/qc-stats.jpg?v=5" alt="Training plan with Plan, Tracking and Survey and your week of workouts" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">03 · TRACK</span>
         <h3>See the progress</h3>
         <p>Every rep, kilo and score is saved. Charts show your form score over time, and the plan grows from what you actually did.</p>
+        <div class="phone"><img src="img/appstore/QC13_04.jpg?v=13" alt="Strength and form chart: reps and weight against form score over time" loading="lazy"></div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- GALLERY -->
-<section id="gallery">
-  <div class="container">
-    <span class="eyebrow">From the app</span>
-    <h2 class="section-title">Inside Quality Coach</h2>
-    <p>Strength and form over time, your coach's notes, every exercise in one place and your plans for the week.</p>
-  </div>
-  <div class="strip">
-    <img src="img/appstore/QC13_04.jpg?v=13" alt="Strength and form chart over time" loading="lazy">
-    <img src="img/appstore/QC13_05.jpg?v=13" alt="Your coach noticed – repeated mistakes across videos" loading="lazy">
-    <img src="img/appstore/QC13_07.jpg?v=13" alt="Quality Coach – all exercises, live voice coach and upload" loading="lazy">
-    <img src="img/appstore/QC13_08.jpg?v=13" alt="Workout plan, meal plan, best score and macros eaten today" loading="lazy">
   </div>
 </section>
 
@@ -520,12 +508,14 @@
     const C = 314.16, target = 80, L = line.getTotalLength();
     const steps = [...card.querySelectorAll('.ana-tiles .t, .ana-graph, .ana-notes h4, .ana-notes p')];
     const counters = [...card.querySelectorAll('[data-count]')];
+    const scr = card.querySelector('.ana-screen'), sc = card.querySelector('.ana-scroll');
+    const scrollDown = () => { const d = Math.max(0, sc.offsetHeight + 34 - scr.clientHeight); sc.style.transform = 'translateY(' + (-d) + 'px)'; };
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let raf = 0, timers = [];
     function fmt(el, v) { const d = +(el.dataset.dec || 0); const s = v.toFixed(d); el.textContent = v < 0 ? '−' + s.slice(1) : s; }
     function reset() {
       cancelAnimationFrame(raf); timers.forEach(clearTimeout); timers = [];
-      card.classList.remove('run'); card.classList.add('armed');
+      card.classList.remove('run'); card.classList.add('armed'); sc.style.transition = 'none'; sc.style.transform = 'none'; void sc.offsetHeight; sc.style.transition = '';
       steps.forEach(s => s.style.transitionDelay = '0s');
       arc.style.strokeDashoffset = C; pct.textContent = '0';
       line.style.strokeDasharray = L; line.style.strokeDashoffset = L; dot.setAttribute('cx', 0); dot.setAttribute('cy', 14);
@@ -559,7 +549,7 @@
         (function g(t) {
           const k = Math.min(1, (t - t2) / d2), len = L * k, p = line.getPointAtLength(len);
           line.style.strokeDashoffset = L - len; dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
-          if (k < 1) raf = requestAnimationFrame(g);
+          if (k < 1) raf = requestAnimationFrame(g); else timers.push(setTimeout(scrollDown, 700));
         })(t2);
       }, 6 * 120 + 200));
     }

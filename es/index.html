@@ -156,7 +156,7 @@
       <figure class="phone ana-video"><img src="../img/appstore/QC13_01.jpg?v=13" alt="Análisis de sentadilla en Quality Coach: esqueleto, ángulos de rodilla y cadera, profundidad de la barra −62 cm y gráfica en directo" loading="lazy"></figure>
 
       <div class="ana-phone" id="ana-live" aria-label="Nota de técnica animada: sentadilla 80 %, 6 repeticiones, 60 cm de recorrido">
-        <div class="ana-screen">
+        <div class="ana-screen"><div class="ana-scroll">
           <div class="ana-top">
             <svg class="ana-ring" viewBox="0 0 120 120" aria-hidden="true">
               <circle cx="60" cy="60" r="50" class="trk"/>
@@ -190,7 +190,7 @@
             <h4 class="fix">Dónde mejorar</h4>
             <p><i class="dot fix"></i><span><b>Profundidad</b> – casi paralela, baja un poco más</span></p>
             <p><i class="dot fix"></i><span><b>Bajada</b> – 0,2 s por repetición es rápido, contrólala (unos 2 s)</span></p>
-          </div>
+          </div></div>
         </div>
       </div>
 
@@ -238,37 +238,25 @@
         <span class="num">01 · CORRIGE</span>
         <h3>Mejora tu técnica</h3>
         <p>Sube una serie o usa el coach por voz. La app detecta tus articulaciones, mide los ángulos, puntúa la serie del 0 al 100 % y te dice qué mejorar primero.</p>
+        <div class="phone"><img src="../img/appstore/QC13_05.jpg?v=13" alt="Tu entrenador lo notó: errores repetidos en cinco vídeos de pino con los ángulos medidos" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">02 · PLANIFICA</span>
         <h3>Entrena bien</h3>
         <p>Responde un cuestionario corto y recibe un plan de 8 semanas para tu nivel, tiempo, lugar y material: primero habilidades, luego fuerza, accesorios, resistencia y un reto.</p>
+        <div class="phone"><img src="../img/qc-stats.jpg?v=5" alt="Plan de entreno con Plan, Registro y Cuestionario y tu semana de entrenos" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">03 · MIDE</span>
         <h3>Ve tu progreso</h3>
         <p>Se guarda cada repetición, cada kilo y cada nota. Las gráficas muestran tu técnica con el tiempo, y el plan avanza según lo que hiciste de verdad.</p>
+        <div class="phone"><img src="../img/appstore/QC13_04.jpg?v=13" alt="Gráfica de fuerza y técnica: repeticiones y peso frente a la nota con el tiempo" loading="lazy"></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- FEATURES -->
-<!-- GALLERY -->
-<section id="gallery">
-  <div class="container">
-    <span class="eyebrow">Desde la app</span>
-    <h2 class="section-title">Dentro de Quality Coach</h2>
-    <p>Fuerza y técnica con el tiempo, las notas de tu entrenador, todos tus ejercicios en un sitio y tus planes de la semana.</p>
-  </div>
-  <div class="strip">
-    <img src="../img/appstore/QC13_04.jpg?v=13" alt="Gráfica de fuerza y técnica con el tiempo" loading="lazy">
-    <img src="../img/appstore/QC13_05.jpg?v=13" alt="Tu entrenador lo notó: errores repetidos en varios vídeos" loading="lazy">
-    <img src="../img/appstore/QC13_07.jpg?v=13" alt="Quality Coach: todos los ejercicios, entrenador por voz y subir vídeo" loading="lazy">
-    <img src="../img/appstore/QC13_08.jpg?v=13" alt="Plan de entreno, menú, mejor nota y macros de hoy" loading="lazy">
-  </div>
-</section>
-
 <section id="features">
   <div class="container">
     <span class="eyebrow">Todo lo que incluye</span>
@@ -558,12 +546,14 @@
     const C = 314.16, target = 80, L = line.getTotalLength();
     const steps = [...card.querySelectorAll('.ana-tiles .t, .ana-graph, .ana-notes h4, .ana-notes p')];
     const counters = [...card.querySelectorAll('[data-count]')];
+    const scr = card.querySelector('.ana-screen'), sc = card.querySelector('.ana-scroll');
+    const scrollDown = () => { const d = Math.max(0, sc.offsetHeight + 34 - scr.clientHeight); sc.style.transform = 'translateY(' + (-d) + 'px)'; };
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let raf = 0, timers = [];
     function fmt(el, v) { const d = +(el.dataset.dec || 0); const s = v.toFixed(d); el.textContent = v < 0 ? '−' + s.slice(1) : s; }
     function reset() {
       cancelAnimationFrame(raf); timers.forEach(clearTimeout); timers = [];
-      card.classList.remove('run'); card.classList.add('armed');
+      card.classList.remove('run'); card.classList.add('armed'); sc.style.transition = 'none'; sc.style.transform = 'none'; void sc.offsetHeight; sc.style.transition = '';
       steps.forEach(s => s.style.transitionDelay = '0s');
       arc.style.strokeDashoffset = C; pct.textContent = '0';
       line.style.strokeDasharray = L; line.style.strokeDashoffset = L; dot.setAttribute('cx', 0); dot.setAttribute('cy', 14);
@@ -597,7 +587,7 @@
         (function g(t) {
           const k = Math.min(1, (t - t2) / d2), len = L * k, p = line.getPointAtLength(len);
           line.style.strokeDashoffset = L - len; dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
-          if (k < 1) raf = requestAnimationFrame(g);
+          if (k < 1) raf = requestAnimationFrame(g); else timers.push(setTimeout(scrollDown, 700));
         })(t2);
       }, 6 * 120 + 200));
     }

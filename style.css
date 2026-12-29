@@ -545,3 +545,11 @@ footer a:hover{color:var(--accent-dark);}
 @media (max-width:820px){.tile.live-hero{grid-template-columns:1fr}.live-pic{min-height:260px;order:-1}.live-copy{padding:24px 22px}}
 .strip>img:first-child{margin-left:auto}.strip>img:last-child{margin-right:auto}
 .live-cues{top:84px;bottom:auto;right:22px}.live-cues .cue{top:0;bottom:auto}
+
+/* live card: phone proportions, the lower part scrolls into view after the graph (Dec 2026) */
+.ana-phone{aspect-ratio:1206/2622;}
+.ana-screen{height:100%;position:relative;overflow:hidden;}
+.ana-scroll{transition:transform 1.6s cubic-bezier(.45,0,.2,1);will-change:transform;}
+@media (prefers-reduced-motion:reduce){.ana-screen{overflow-y:auto}.ana-scroll{transition:none}}
+.ana-grid{grid-template-columns:minmax(0,270px) minmax(0,300px) minmax(0,1fr);align-items:center}.ana-video{margin-top:0}@media (max-width:1000px){.ana-grid{grid-template-columns:minmax(0,260px) minmax(0,300px)}}@media (max-width:640px){.ana-grid{grid-template-columns:minmax(0,300px)}}
+.pillar .phone img{aspect-ratio:1206/2622;object-fit:cover;object-position:top center}
