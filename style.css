@@ -514,3 +514,7 @@ footer a:hover{color:var(--accent-dark);}
 .ana-phone.run .ana-tiles .t,.ana-phone.run .ana-graph,.ana-phone.run .ana-notes h4,.ana-phone.run .ana-notes p{opacity:1;transform:none;transition:opacity .45s ease,transform .45s ease;}
 @media (max-width:1000px){.ana-grid{grid-template-columns:minmax(0,260px) minmax(0,330px);justify-content:center;}.ana-side{grid-column:1 / -1;}}
 @media (max-width:640px){.ana-grid{grid-template-columns:minmax(0,340px);justify-content:center;}.ana-video{width:240px;margin:0 auto;transform:none;}.ana-mini{max-width:none;}}
+
+/* one line under each feature group instead of a dozen more tiles (Dec 2026) */
+.also{margin:18px 0 0;padding:14px 18px;border:1px dashed var(--line);border-radius:14px;font-size:.92rem;color:var(--muted);line-height:1.6;}
+.also.also-dark{border-color:rgba(255,255,255,.15);color:#aebbc0;}
