@@ -37,7 +37,7 @@
       "downloadUrl": "https://apps.apple.com/app/id6840747018",
       "installUrl": "https://apps.apple.com/app/id6840747018",
       "image": "https://cernyakos-cpu.github.io/qualitycoach/img/icon.png?v=3",
-      "screenshot": "https://cernyakos-cpu.github.io/qualitycoach/img/qc-pullup.jpg",
+      "screenshot": "https://cernyakos-cpu.github.io/qualitycoach/img/appstore/QC13_01.jpg",
       "description": "AI exercise form checker for calisthenics and strength training: film a set and get a 0–100 % form score, joint angles and coaching tips. Personal training plans, an AI 7-day meal plan, a macro and calorie tracker with food photo estimates, rep counter, EMOM/AMRAP timer and progress charts.",
       "featureList": "Video form analysis, Form score 0-100%, Live voice coach, Rep counter, Personal training plan, Top set and back-off progression, EMOM and AMRAP timer, Jump rope challenges, AI 7-day meal plan, Macro tracker, Calorie counter from food photos, Progress charts",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
@@ -61,7 +61,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -125,8 +125,8 @@
       <div class="hero-badges"><span>Form score 0–100 %</span><span>Live voice coach</span><span>Adaptive plans</span><span>Meal plans &amp; macros</span><span>Progress charts</span></div>
     </div>
     <div class="hero-phones" aria-hidden="true">
-      <div class="phone back"><img src="img/qc-handstand.jpg" alt="AI form check of a handstand with joint angles and form score"></div>
-      <div class="phone front"><img src="img/qc-home.jpg?v=5" alt="Quality Coach home screen: form check, workout plan, meal plan, macros eaten today and calendar"></div>
+      <div class="phone back"><img src="img/appstore/QC13_02.jpg?v=13" alt="Squat form score 80 % with reps, range, speed, tempo and coach notes"></div>
+      <div class="phone front"><img src="img/appstore/QC13_01.jpg?v=13" alt="AI squat analysis with skeleton, joint angles and bar depth in cm"></div>
     </div>
   </div>
 </section>
@@ -138,10 +138,76 @@
   <a class="btn" href="https://cernyakos-cpu.github.io/">Train with Akos Fitness →</a>
 </div></section>
 
+<!-- LIVE ANALYSIS – the score counts up, then the details appear -->
+<section id="analysis" class="ana">
+  <div class="container">
+    <span class="eyebrow">Inside one analysis</span>
+    <h2 class="section-title">Film one set. Get every number.</h2>
+    <p class="lead">This is a real squat set from the app: the skeleton and the bar depth on the video, a form score, and then everything behind it – reps, range, speed, tempo, how much you slowed down, what went well and what to fix next.</p>
+    <div class="ana-grid">
+      <figure class="phone ana-video"><img src="img/appstore/QC13_01.jpg?v=13" alt="Quality Coach squat analysis: skeleton, knee and hip angles, bar depth −62 cm from standing and a live depth graph" loading="lazy"></figure>
+
+      <div class="ana-phone" id="ana-live" aria-label="Animated form score: squat 80 %, 6 reps, 60 cm range">
+        <div class="ana-screen">
+          <div class="ana-top">
+            <svg class="ana-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="50" class="trk"/>
+              <circle cx="60" cy="60" r="50" class="val" id="ana-arc"/>
+            </svg>
+            <div class="ana-num"><b id="ana-pct">0</b><small>%</small></div>
+            <div class="ana-title"><b>SQUAT</b><span>Form score</span></div>
+          </div>
+          <div class="ana-tiles">
+            <div class="t"><small>REPS</small><b data-count="6">6</b></div>
+            <div class="t"><small>RANGE</small><b><span data-count="60">60</span> cm</b></div>
+            <div class="t"><small>SPEED UP</small><b><span data-count="0.98" data-dec="2">0.98</span> m/s</b></div>
+            <div class="t"><small>TEMPO</small><b>0.7 s up · 0.6 s down</b></div>
+            <div class="t"><small>SPEED DROP</small><b><span data-count="-28">−28</span>%</b></div>
+            <div class="t grey"><small>WEIGHT</small><b>Add</b><i>tap to enter it</i></div>
+          </div>
+          <div class="ana-graph">
+            <div class="g-head"><b>BAR DEPTH · FROM THE START</b><span>BOTTOM</span></div>
+            <div class="g-nums"><span><b>−57</b> cm now</span><span><b>−62</b> deepest</span><span class="o"><b>0.99</b> m/s down</span></div>
+            <svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="0" y1="14" x2="300" y2="14" class="zero"/>
+              <line x1="0" y1="80" x2="300" y2="80" class="deep"/>
+              <path id="ana-line" d="M0 14 L10 14 C20 14 22 78 33 78 C44 78 46 15 56 15 C66 14 68 80 79 80 C90 80 92 15 102 15 C112 14 114 77 125 77 C136 77 138 15 148 15 C158 14 160 79 171 79 C182 79 184 15 194 15 C204 14 206 76 217 76 C228 76 230 15 240 15 C250 14 252 74 263 74 C274 74 276 15 286 15 L300 14"/>
+              <circle id="ana-dot" r="4.5" cx="0" cy="14"/>
+            </svg>
+          </div>
+          <div class="ana-notes">
+            <h4 class="ok">What went well</h4>
+            <p><i class="dot ok"></i><span><b>Lockout</b> – full range at the top of every rep</span></p>
+            <p><i class="dot ok"></i><span><b>Consistency</b> – every rep looks the same</span></p>
+            <h4 class="fix">Where you can improve</h4>
+            <p><i class="dot fix"></i><span><b>Depth</b> – about parallel, go a little deeper</span></p>
+            <p><i class="dot fix"></i><span><b>Lowering</b> – 0.2 s per rep is fast, control it (about 2 s)</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ana-side">
+        <ul class="ana-list">
+          <li><b>Form score 0–100 %</b> – one number for the whole set, compared with your earlier videos.</li>
+          <li><b>Measured, not guessed</b> – joint angles, bar depth in cm, range, speed and tempo for every rep.</li>
+          <li><b>Fatigue you can see</b> – the speed drop shows how much the last reps slowed down.</li>
+          <li><b>Scrub the graph</b> – drag on it and the video jumps to that moment.</li>
+          <li><b>Coach notes</b> – praise for what worked, and the one or two things to fix next.</li>
+          <li><b>Your coach noticed</b> – the same fault in several videos gets flagged, and marked fixed when it's gone.</li>
+        </ul>
+        <div class="ana-mini">
+          <figure class="phone"><img src="img/appstore/QC13_04.jpg?v=13" alt="Strength and form chart: reps and weight against form score over time" loading="lazy"></figure>
+          <figure class="phone"><img src="img/appstore/QC13_05.jpg?v=13" alt="Your coach noticed: repeated mistakes across five handstand videos with the measured angles" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- HOME SCREEN -->
 <section id="today" class="today">
   <div class="container today-grid">
-    <div class="phone today-phone"><img src="img/qc-home.jpg?v=5" alt="Quality Coach home screen with the form check card, today's workout, next meal, macros eaten today and the monthly calendar" loading="lazy"></div>
+    <div class="phone today-phone"><img src="img/appstore/QC13_06.jpg?v=13" alt="Quality Coach home screen with the form check card, today's workout, next meal, macros eaten today and the monthly calendar" loading="lazy"></div>
     <div>
       <span class="eyebrow">Your day at a glance</span>
       <h2 class="section-title">One screen. Everything for today.</h2>
@@ -168,7 +234,7 @@
         <span class="num">01 · CORRECT</span>
         <h3>Fix your form</h3>
         <p>Upload a set from your phone or use the live voice coach. The app finds your joints, measures the angles, scores the set from 0 to 100 % and tells you the one thing to improve.</p>
-        <div class="phone"><img src="img/qc-pullup.jpg" alt="Pull-up analysis with joint angles and coach summary" loading="lazy"></div>
+        <div class="phone"><img src="img/appstore/QC13_02.jpg?v=13" alt="Form score with reps, range, speed, tempo and coach notes" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">02 · PLAN</span>
@@ -180,7 +246,7 @@
         <span class="num">03 · TRACK</span>
         <h3>See the progress</h3>
         <p>Every rep, kilo and score is saved. Charts show your form score over time, and the plan grows from what you actually did.</p>
-        <div class="phone"><img src="img/qc-progress.jpg?v=5" alt="Form score progress chart and video album" loading="lazy"></div>
+        <div class="phone"><img src="img/appstore/QC13_03.jpg?v=13" alt="Progress chart of form scores for every exercise and the exercise folders" loading="lazy"></div>
       </div>
     </div>
   </div>
@@ -194,6 +260,11 @@
     <p>Every video gets a shareable card: the best frame with the skeleton, the measured angles, a rating for each point and a short coach summary.</p>
   </div>
   <div class="strip">
+    <img src="img/appstore/QC13_01.jpg?v=13" alt="Squat analysis with skeleton, angles and bar depth graph" loading="lazy">
+    <img src="img/appstore/QC13_02.jpg?v=13" alt="Squat form score 80 % with all details" loading="lazy">
+    <img src="img/appstore/QC13_04.jpg?v=13" alt="Strength and form chart" loading="lazy">
+    <img src="img/appstore/QC13_05.jpg?v=13" alt="Your coach noticed – repeated mistakes" loading="lazy">
+    <img src="img/appstore/QC13_03.jpg?v=13" alt="Progress chart for all exercises" loading="lazy">
     <img src="img/qc-handstand.jpg" alt="Handstand analysis card" loading="lazy">
     <img src="img/qc-pullup.jpg" alt="Pull-up analysis card" loading="lazy">
     <img src="img/qc-rope.jpg" alt="Jump rope analysis card" loading="lazy">
@@ -579,6 +650,68 @@
   })();
   // close the mobile menu after tapping a link
   document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
+</script>
+<script>
+  // Inside one analysis: every time the card is fully on screen the score counts up from 0,
+  // then the tiles, the depth graph and the coach notes appear one after another.
+  (function () {
+    const card = document.getElementById('ana-live'); if (!card) return;
+    const arc = document.getElementById('ana-arc'), pct = document.getElementById('ana-pct');
+    const line = document.getElementById('ana-line'), dot = document.getElementById('ana-dot');
+    const C = 314.16, target = 80, L = line.getTotalLength();
+    const steps = [...card.querySelectorAll('.ana-tiles .t, .ana-graph, .ana-notes h4, .ana-notes p')];
+    const counters = [...card.querySelectorAll('[data-count]')];
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0, timers = [];
+    function fmt(el, v) { const d = +(el.dataset.dec || 0); const s = v.toFixed(d); el.textContent = v < 0 ? '−' + s.slice(1) : s; }
+    function reset() {
+      cancelAnimationFrame(raf); timers.forEach(clearTimeout); timers = [];
+      card.classList.remove('run'); card.classList.add('armed');
+      steps.forEach(s => s.style.transitionDelay = '0s');
+      arc.style.strokeDashoffset = C; pct.textContent = '0';
+      line.style.strokeDasharray = L; line.style.strokeDashoffset = L; dot.setAttribute('cx', 0); dot.setAttribute('cy', 14);
+      counters.forEach(el => fmt(el, 0));
+    }
+    function finish() {
+      card.classList.remove('armed'); card.classList.add('run');
+      arc.style.strokeDashoffset = C * (1 - target / 100); pct.textContent = target;
+      line.style.strokeDashoffset = 0; const p = line.getPointAtLength(L); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+      counters.forEach(el => fmt(el, +el.dataset.count));
+    }
+    function play() {
+      reset(); if (still) { finish(); return; }
+      const t0 = performance.now(), dur = 1600;
+      (function ring(t) {
+        const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        arc.style.strokeDashoffset = C * (1 - e * target / 100); pct.textContent = Math.round(e * target);
+        if (k < 1) raf = requestAnimationFrame(ring); else details();
+      })(t0);
+    }
+    function details() {
+      card.classList.remove('armed'); card.classList.add('run');
+      steps.forEach((s, i) => s.style.transitionDelay = (i * 0.12) + 's');
+      const t1 = performance.now();
+      counters.forEach(el => {
+        const to = +el.dataset.count;
+        (function c(t) { const k = Math.min(1, (t - t1) / 900); fmt(el, to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(c); })(t1);
+      });
+      timers.push(setTimeout(() => {           // the bar-depth graph draws itself, the dot follows the bar
+        const t2 = performance.now(), d2 = 2200;
+        (function g(t) {
+          const k = Math.min(1, (t - t2) / d2), len = L * k, p = line.getPointAtLength(len);
+          line.style.strokeDashoffset = L - len; dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+          if (k < 1) raf = requestAnimationFrame(g);
+        })(t2);
+      }, 6 * 120 + 200));
+    }
+    reset();
+    if (!('IntersectionObserver' in window)) { finish(); return; }
+    let shown = false;
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.intersectionRatio >= 0.55 && !shown) { shown = true; play(); }
+      else if (e.intersectionRatio === 0) { shown = false; reset(); }
+    }), { threshold: [0, 0.55] }).observe(card);
+  })();
 </script>
 </body>
 </html>

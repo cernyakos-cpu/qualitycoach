@@ -37,7 +37,7 @@
    "downloadUrl": "https://apps.apple.com/app/id6840747018",
    "installUrl": "https://apps.apple.com/app/id6840747018",
    "image": "https://cernyakos-cpu.github.io/qualitycoach/img/icon.png?v=3",
-   "screenshot": "https://cernyakos-cpu.github.io/qualitycoach/img/qc-pullup.jpg",
+   "screenshot": "https://cernyakos-cpu.github.io/qualitycoach/img/appstore/QC13_01.jpg",
    "description": "App con IA que corrige la técnica en calistenia y fuerza: graba una serie y recibe una nota del 0 al 100 %, ángulos y consejos. Planes de entrenamiento personales, menú de 7 días con IA, contador de calorías y macros con foto, contador de repeticiones, temporizador EMOM/AMRAP y gráficas de progreso.",
    "featureList": "Análisis de técnica en vídeo, Nota de técnica 0-100 %, Entrenador por voz en directo, Contador de repeticiones, Plan de entrenamiento personal, Progresión con serie principal y descarga, Temporizador EMOM y AMRAP, Retos de comba, Menú de 7 días con IA, Contador de macros, Contador de calorías con foto, Gráficas de progreso",
    "offers": {
@@ -99,7 +99,7 @@
   }
  ]
 }</script>
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=13">
 </head>
 <body>
 
@@ -163,8 +163,8 @@
       <div class="hero-badges"><span>Nota de técnica 0–100 %</span><span>Entrenador por voz en directo</span><span>Planes que se adaptan</span><span>Menús y macros</span><span>Gráficas de progreso</span></div>
     </div>
     <div class="hero-phones" aria-hidden="true">
-      <div class="phone back"><img src="../img/qc-handstand.jpg" alt="Análisis de técnica de un pino con ángulos y nota"></div>
-      <div class="phone front"><img src="../img/qc-home.jpg?v=5" alt="Pantalla de inicio de Quality Coach: análisis de técnica, plan de entreno, menú, macros de hoy y calendario"></div>
+      <div class="phone back"><img src="../img/appstore/QC13_02.jpg?v=13" alt="Nota de técnica de sentadilla 80 % con repeticiones, recorrido, velocidad, tempo y notas"></div>
+      <div class="phone front"><img src="../img/appstore/QC13_01.jpg?v=13" alt="Análisis de sentadilla con esqueleto, ángulos y profundidad de la barra en cm"></div>
     </div>
   </div>
 </section>
@@ -176,10 +176,76 @@
   <a class="btn" href="https://cernyakos-cpu.github.io/">Entrena con Akos Fitness →</a>
 </div></section>
 
+<!-- ANÁLISIS EN DIRECTO – the score counts up, then the details appear -->
+<section id="analysis" class="ana">
+  <div class="container">
+    <span class="eyebrow">Dentro de un análisis</span>
+    <h2 class="section-title">Graba una serie. Recibe cada dato.</h2>
+    <p class="lead">Es una serie real de sentadilla en la app: el esqueleto y la profundidad de la barra en el vídeo, una nota de técnica y todo lo que hay detrás – repeticiones, recorrido, velocidad, tempo, cuánto te frenaste, qué salió bien y qué corregir.</p>
+    <div class="ana-grid">
+      <figure class="phone ana-video"><img src="../img/appstore/QC13_01.jpg?v=13" alt="Análisis de sentadilla en Quality Coach: esqueleto, ángulos de rodilla y cadera, profundidad de la barra −62 cm y gráfica en directo" loading="lazy"></figure>
+
+      <div class="ana-phone" id="ana-live" aria-label="Nota de técnica animada: sentadilla 80 %, 6 repeticiones, 60 cm de recorrido">
+        <div class="ana-screen">
+          <div class="ana-top">
+            <svg class="ana-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="50" class="trk"/>
+              <circle cx="60" cy="60" r="50" class="val" id="ana-arc"/>
+            </svg>
+            <div class="ana-num"><b id="ana-pct">0</b><small>%</small></div>
+            <div class="ana-title"><b>SENTADILLA</b><span>Nota de técnica</span></div>
+          </div>
+          <div class="ana-tiles">
+            <div class="t"><small>REPS</small><b data-count="6">6</b></div>
+            <div class="t"><small>RECORRIDO</small><b><span data-count="60">60</span> cm</b></div>
+            <div class="t"><small>VEL. SUBIDA</small><b><span data-count="0.98" data-dec="2">0.98</span> m/s</b></div>
+            <div class="t"><small>TEMPO</small><b>0,7 s sube · 0,6 s baja</b></div>
+            <div class="t"><small>PÉRDIDA VEL.</small><b><span data-count="-28">−28</span>%</b></div>
+            <div class="t grey"><small>PESO</small><b>Añadir</b><i>toca para escribirlo</i></div>
+          </div>
+          <div class="ana-graph">
+            <div class="g-head"><b>PROFUNDIDAD · DESDE EL INICIO</b><span>ABAJO</span></div>
+            <div class="g-nums"><span><b>−57</b> cm ahora</span><span><b>−62</b> lo más hondo</span><span class="o"><b>0.99</b> m/s bajada</span></div>
+            <svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="0" y1="14" x2="300" y2="14" class="zero"/>
+              <line x1="0" y1="80" x2="300" y2="80" class="deep"/>
+              <path id="ana-line" d="M0 14 L10 14 C20 14 22 78 33 78 C44 78 46 15 56 15 C66 14 68 80 79 80 C90 80 92 15 102 15 C112 14 114 77 125 77 C136 77 138 15 148 15 C158 14 160 79 171 79 C182 79 184 15 194 15 C204 14 206 76 217 76 C228 76 230 15 240 15 C250 14 252 74 263 74 C274 74 276 15 286 15 L300 14"/>
+              <circle id="ana-dot" r="4.5" cx="0" cy="14"/>
+            </svg>
+          </div>
+          <div class="ana-notes">
+            <h4 class="ok">Qué salió bien</h4>
+            <p><i class="dot ok"></i><span><b>Bloqueo</b> – recorrido completo arriba en cada repetición</span></p>
+            <p><i class="dot ok"></i><span><b>Constancia</b> – todas las repeticiones iguales</span></p>
+            <h4 class="fix">Dónde mejorar</h4>
+            <p><i class="dot fix"></i><span><b>Profundidad</b> – casi paralela, baja un poco más</span></p>
+            <p><i class="dot fix"></i><span><b>Bajada</b> – 0,2 s por repetición es rápido, contrólala (unos 2 s)</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ana-side">
+        <ul class="ana-list">
+          <li><b>Nota de técnica 0–100 %</b> – un número para toda la serie, comparado con tus vídeos anteriores.</li>
+          <li><b>Medido, no adivinado</b> – ángulos, profundidad de la barra en cm, recorrido, velocidad y tempo de cada repetición.</li>
+          <li><b>La fatiga se ve</b> – la pérdida de velocidad muestra cuánto se frenaron las últimas repeticiones.</li>
+          <li><b>Recorre la gráfica</b> – arrastra el dedo y el vídeo salta a ese momento.</li>
+          <li><b>Notas del entrenador</b> – lo que hiciste bien y las una o dos cosas a corregir.</li>
+          <li><b>Tu entrenador lo notó</b> – el mismo fallo en varios vídeos se avisa, y se marca como corregido cuando desaparece.</li>
+        </ul>
+        <div class="ana-mini">
+          <figure class="phone"><img src="../img/appstore/QC13_04.jpg?v=13" alt="Gráfica de fuerza y técnica: repeticiones y peso frente a la nota con el tiempo" loading="lazy"></figure>
+          <figure class="phone"><img src="../img/appstore/QC13_05.jpg?v=13" alt="Tu entrenador lo notó: errores repetidos en cinco vídeos de pino con los ángulos medidos" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PANTALLA DE INICIO -->
 <section id="today" class="today">
   <div class="container today-grid">
-    <div class="phone today-phone"><img src="../img/qc-home.jpg?v=5" alt="Pantalla de inicio de Quality Coach con el análisis de técnica, el entreno de hoy, la próxima comida, los macros de hoy y el calendario" loading="lazy"></div>
+    <div class="phone today-phone"><img src="../img/appstore/QC13_06.jpg?v=13" alt="Pantalla de inicio de Quality Coach con el análisis de técnica, el entreno de hoy, la próxima comida, los macros de hoy y el calendario" loading="lazy"></div>
     <div>
       <span class="eyebrow">Tu día de un vistazo</span>
       <h2 class="section-title">Una pantalla. Todo lo de hoy.</h2>
@@ -206,7 +272,7 @@
         <span class="num">01 · CORRIGE</span>
         <h3>Mejora tu técnica</h3>
         <p>Sube una serie o usa el coach por voz. La app detecta tus articulaciones, mide los ángulos, puntúa la serie del 0 al 100 % y te dice qué mejorar primero.</p>
-        <div class="phone"><img src="../img/qc-pullup.jpg" alt="Análisis de una dominada con ángulos y resumen del entrenador" loading="lazy"></div>
+        <div class="phone"><img src="../img/appstore/QC13_02.jpg?v=13" alt="Nota de técnica con repeticiones, recorrido, velocidad, tempo y notas del entrenador" loading="lazy"></div>
       </div>
       <div class="pillar">
         <span class="num">02 · PLANIFICA</span>
@@ -218,7 +284,7 @@
         <span class="num">03 · MIDE</span>
         <h3>Ve tu progreso</h3>
         <p>Se guarda cada repetición, cada kilo y cada nota. Las gráficas muestran tu técnica con el tiempo, y el plan avanza según lo que hiciste de verdad.</p>
-        <div class="phone"><img src="../img/qc-progress.jpg?v=5" alt="Gráfica de progreso de la técnica y álbum de vídeos" loading="lazy"></div>
+        <div class="phone"><img src="../img/appstore/QC13_03.jpg?v=13" alt="Gráfica de progreso de la técnica de cada ejercicio y sus carpetas" loading="lazy"></div>
       </div>
     </div>
   </div>
@@ -232,6 +298,11 @@
     <p>Cada vídeo genera una tarjeta para compartir: el mejor fotograma con el esqueleto, los ángulos medidos, una valoración de cada punto y un breve resumen del entrenador.</p>
   </div>
   <div class="strip">
+    <img src="../img/appstore/QC13_01.jpg?v=13" alt="Análisis de sentadilla con esqueleto, ángulos y gráfica de profundidad" loading="lazy">
+    <img src="../img/appstore/QC13_02.jpg?v=13" alt="Nota de técnica de sentadilla 80 % con todos los detalles" loading="lazy">
+    <img src="../img/appstore/QC13_04.jpg?v=13" alt="Gráfica de fuerza y técnica" loading="lazy">
+    <img src="../img/appstore/QC13_05.jpg?v=13" alt="Tu entrenador lo notó – errores repetidos" loading="lazy">
+    <img src="../img/appstore/QC13_03.jpg?v=13" alt="Gráfica de progreso de todos los ejercicios" loading="lazy">
     <img src="../img/qc-handstand.jpg" alt="Tarjeta de análisis de un pino" loading="lazy">
     <img src="../img/qc-pullup.jpg" alt="Tarjeta de análisis de una dominada" loading="lazy">
     <img src="../img/qc-rope.jpg" alt="Tarjeta de análisis de comba" loading="lazy">
@@ -617,6 +688,68 @@
   })();
   // close the mobile menu after tapping a link
   document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
+</script>
+<script>
+  // Inside one analysis: every time the card is fully on screen the score counts up from 0,
+  // then the tiles, the depth graph and the coach notes appear one after another.
+  (function () {
+    const card = document.getElementById('ana-live'); if (!card) return;
+    const arc = document.getElementById('ana-arc'), pct = document.getElementById('ana-pct');
+    const line = document.getElementById('ana-line'), dot = document.getElementById('ana-dot');
+    const C = 314.16, target = 80, L = line.getTotalLength();
+    const steps = [...card.querySelectorAll('.ana-tiles .t, .ana-graph, .ana-notes h4, .ana-notes p')];
+    const counters = [...card.querySelectorAll('[data-count]')];
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0, timers = [];
+    function fmt(el, v) { const d = +(el.dataset.dec || 0); const s = v.toFixed(d); el.textContent = v < 0 ? '−' + s.slice(1) : s; }
+    function reset() {
+      cancelAnimationFrame(raf); timers.forEach(clearTimeout); timers = [];
+      card.classList.remove('run'); card.classList.add('armed');
+      steps.forEach(s => s.style.transitionDelay = '0s');
+      arc.style.strokeDashoffset = C; pct.textContent = '0';
+      line.style.strokeDasharray = L; line.style.strokeDashoffset = L; dot.setAttribute('cx', 0); dot.setAttribute('cy', 14);
+      counters.forEach(el => fmt(el, 0));
+    }
+    function finish() {
+      card.classList.remove('armed'); card.classList.add('run');
+      arc.style.strokeDashoffset = C * (1 - target / 100); pct.textContent = target;
+      line.style.strokeDashoffset = 0; const p = line.getPointAtLength(L); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+      counters.forEach(el => fmt(el, +el.dataset.count));
+    }
+    function play() {
+      reset(); if (still) { finish(); return; }
+      const t0 = performance.now(), dur = 1600;
+      (function ring(t) {
+        const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        arc.style.strokeDashoffset = C * (1 - e * target / 100); pct.textContent = Math.round(e * target);
+        if (k < 1) raf = requestAnimationFrame(ring); else details();
+      })(t0);
+    }
+    function details() {
+      card.classList.remove('armed'); card.classList.add('run');
+      steps.forEach((s, i) => s.style.transitionDelay = (i * 0.12) + 's');
+      const t1 = performance.now();
+      counters.forEach(el => {
+        const to = +el.dataset.count;
+        (function c(t) { const k = Math.min(1, (t - t1) / 900); fmt(el, to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(c); })(t1);
+      });
+      timers.push(setTimeout(() => {           // the bar-depth graph draws itself, the dot follows the bar
+        const t2 = performance.now(), d2 = 2200;
+        (function g(t) {
+          const k = Math.min(1, (t - t2) / d2), len = L * k, p = line.getPointAtLength(len);
+          line.style.strokeDashoffset = L - len; dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+          if (k < 1) raf = requestAnimationFrame(g);
+        })(t2);
+      }, 6 * 120 + 200));
+    }
+    reset();
+    if (!('IntersectionObserver' in window)) { finish(); return; }
+    let shown = false;
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.intersectionRatio >= 0.55 && !shown) { shown = true; play(); }
+      else if (e.intersectionRatio === 0) { shown = false; reset(); }
+    }), { threshold: [0, 0.55] }).observe(card);
+  })();
 </script>
 </body>
 </html>
